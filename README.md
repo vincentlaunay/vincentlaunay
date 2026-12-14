@@ -11,6 +11,10 @@
   &nbsp;&nbsp;
   <a href="https://apps.apple.com/us/developer/vincent-launay/id1198218316"><img src="https://img.icons8.com/fluency/96/apple-app-store.png" width="40" alt="App Store"/></a>
   &nbsp;&nbsp;
+  <a href="https://www.instagram.com/vincentlaunay.dev"><img src="https://img.icons8.com/fluency/96/instagram-new.png" width="40" alt="Instagram"/></a>
+  &nbsp;&nbsp;
+  <a href="https://www.threads.com/@vincentlaunay.dev"><img src="https://img.icons8.com/fluency/96/threads.png" width="40" alt="Threads"/></a>
+  &nbsp;&nbsp;
   <a href="https://www.tiktok.com/@vincentlaunay.dev"><img src="https://img.icons8.com/fluency/96/tiktok.png" width="40" alt="TikTok"/></a>
   &nbsp;&nbsp;
   <a href="https://www.facebook.com/profile.php?id=1308100665"><img src="https://img.icons8.com/fluency/96/facebook.png" width="40" alt="Facebook"/></a>
