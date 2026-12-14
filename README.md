@@ -7,17 +7,17 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/vincent-launay-dev/"><img src="https://img.icons8.com/pulsar-gradient/96/linkedin.png" width="36" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/vincent-launay-dev/"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e2/89/75/e289756f-8b51-35f1-8aca-42dbec5e0a28/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/128x128ia-75.png" width="32" align="middle" alt="LinkedIn"/></a>
   &nbsp;
-  <a href="https://apps.apple.com/us/developer/vincent-launay/id1198218316"><img src="https://img.icons8.com/pulsar-gradient/96/apple-app-store.png" width="36" alt="App Store"/></a>
+  <a href="https://apps.apple.com/us/developer/vincent-launay/id1198218316"><img src="https://developer.apple.com/assets/elements/icons/app-store/app-store-128x128_2x.png" width="35" align="middle" alt="App Store"/></a>
   &nbsp;
-  <a href="https://www.instagram.com/vincentlaunay.dev"><img src="https://img.icons8.com/pulsar-gradient/96/instagram-new.png" width="36" alt="Instagram"/></a>
+  <a href="https://www.instagram.com/vincentlaunay.dev"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/74/e2/c2/74e2c225-72f6-7f03-8348-7170809c3e88/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/128x128ia-75.png" width="32" align="middle" alt="Instagram"/></a>
   &nbsp;
-  <a href="https://www.threads.com/@vincentlaunay.dev"><img src="https://img.icons8.com/pulsar-gradient/96/threads.png" width="36" alt="Threads"/></a>
+  <a href="https://www.threads.com/@vincentlaunay.dev"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/39/5f/42395f1e-b9ea-7d8f-6795-35f45885f59c/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/128x128ia-75.png" width="32" align="middle" alt="Threads"/></a>
   &nbsp;
-  <a href="https://www.tiktok.com/@vincentlaunay.dev"><img src="https://img.icons8.com/pulsar-gradient/96/tiktok.png" width="36" alt="TikTok"/></a>
+  <a href="https://www.tiktok.com/@vincentlaunay.dev"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/8b/cb/7e8bcba5-8ac4-49f1-9935-652ef16899e1/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/128x128ia-75.png" width="32" align="middle" alt="TikTok"/></a>
   &nbsp;
-  <a href="https://www.facebook.com/profile.php?id=1308100665"><img src="https://img.icons8.com/pulsar-gradient/96/facebook-new.png" width="36" alt="Facebook"/></a>
+  <a href="https://www.facebook.com/profile.php?id=1308100665"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/d8/26/83d8260a-7349-bcca-6980-52a13154f51d/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/128x128ia-75.png" width="32" align="middle" alt="Facebook"/></a>
 </p>
 
 ## About Me
@@ -36,13 +36,13 @@ I'm drawn to the places where design, interaction and technology overlap: augmen
   <br/>
   My independent studio, where I design, build and publish apps, with a focus on digital magic and mentalism.
   <br/>
-  <a href="https://xtremagic.com"><img src="https://img.icons8.com/pulsar-gradient/96/globe.png" width="26" alt="Xtremagic website"/></a>
+  <a href="https://xtremagic.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/octicon/globe-24.svg?color=%239198a1"/><img src="https://api.iconify.design/octicon/globe-24.svg?color=%2359636e" width="26" align="middle" alt="Xtremagic website"/></picture></a>
   &nbsp;
-  <a href="https://github.com/xtremagic"><img src="https://img.icons8.com/pulsar-gradient/96/github.png" width="26" alt="Xtremagic on GitHub"/></a>
+  <a href="https://github.com/xtremagic"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/cc/91/cfcc91ef-a921-6232-6eda-818c7167a8b1/AppIcon-0-0-1x_U007epad-0-1-85-220.png/96x96ia-75.png" width="24" align="middle" alt="Xtremagic on GitHub"/></a>
   &nbsp;
-  <a href="https://www.instagram.com/xtremagic/"><img src="https://img.icons8.com/pulsar-gradient/96/instagram-new.png" width="26" alt="Xtremagic on Instagram"/></a>
+  <a href="https://www.instagram.com/xtremagic/"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/74/e2/c2/74e2c225-72f6-7f03-8348-7170809c3e88/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/96x96ia-75.png" width="24" align="middle" alt="Xtremagic on Instagram"/></a>
   &nbsp;
-  <a href="https://x.com/xtremagic"><img src="https://img.icons8.com/pulsar-gradient/96/twitterx.png" width="26" alt="Xtremagic on X"/></a>
+  <a href="https://x.com/xtremagic"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/1e/ca/0d1eca0e-fd98-bd66-dc69-7a81d85e829d/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/96x96ia-75.png" width="24" align="middle" alt="Xtremagic on X"/></a>
 </p>
 
 <br clear="left"/>
@@ -53,11 +53,11 @@ I'm drawn to the places where design, interaction and technology overlap: augmen
   <br/>
   My personal creative lab: software experiments, prototypes, interactive concepts and new ideas, explored before they become anything else.
   <br/>
-  <a href="https://www.instagram.com/paperartifact/"><img src="https://img.icons8.com/pulsar-gradient/96/instagram-new.png" width="26" alt="PaperArtifact on Instagram"/></a>
+  <a href="https://www.instagram.com/paperartifact/"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/74/e2/c2/74e2c225-72f6-7f03-8348-7170809c3e88/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/96x96ia-75.png" width="24" align="middle" alt="PaperArtifact on Instagram"/></a>
   &nbsp;
-  <a href="https://www.tiktok.com/@paperartifact"><img src="https://img.icons8.com/pulsar-gradient/96/tiktok.png" width="26" alt="PaperArtifact on TikTok"/></a>
+  <a href="https://www.tiktok.com/@paperartifact"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/8b/cb/7e8bcba5-8ac4-49f1-9935-652ef16899e1/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/96x96ia-75.png" width="24" align="middle" alt="PaperArtifact on TikTok"/></a>
   &nbsp;
-  <a href="https://x.com/PaperArtifactX"><img src="https://img.icons8.com/pulsar-gradient/96/twitterx.png" width="26" alt="PaperArtifact on X"/></a>
+  <a href="https://x.com/PaperArtifactX"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/1e/ca/0d1eca0e-fd98-bd66-dc69-7a81d85e829d/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/96x96ia-75.png" width="24" align="middle" alt="PaperArtifact on X"/></a>
 </p>
 
 <br clear="left"/>
