@@ -52,6 +52,8 @@ I'm drawn to the places where design, interaction and technology overlap: augmen
   <a href="https://www.tiktok.com/@paperartifact">@paperartifact on TikTok</a>
 </p>
 
+<br clear="left"/>
+
 ## Technology Stack
 
 <p>
