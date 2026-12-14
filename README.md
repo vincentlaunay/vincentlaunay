@@ -43,9 +43,10 @@ I'm drawn to the places where design, interaction and technology overlap: augmen
   <a href="https://www.instagram.com/xtremagic/"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/74/e2/c2/74e2c225-72f6-7f03-8348-7170809c3e88/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/96x96ia-75.png" width="24" align="middle" alt="Xtremagic on Instagram"/></a>
   &nbsp;
   <a href="https://x.com/xtremagic"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/1e/ca/0d1eca0e-fd98-bd66-dc69-7a81d85e829d/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/96x96ia-75.png" width="24" align="middle" alt="Xtremagic on X"/></a>
+  <br clear="left"/>
 </p>
 
-<br clear="left"/>
+<br/>
 
 <p>
   <a href="https://www.tiktok.com/@paperartifact"><img src="assets/paperartifact.png" width="80" align="left" alt="PaperArtifact logo"/></a>
@@ -58,9 +59,10 @@ I'm drawn to the places where design, interaction and technology overlap: augmen
   <a href="https://www.tiktok.com/@paperartifact"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/8b/cb/7e8bcba5-8ac4-49f1-9935-652ef16899e1/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/96x96ia-75.png" width="24" align="middle" alt="PaperArtifact on TikTok"/></a>
   &nbsp;
   <a href="https://x.com/PaperArtifactX"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/1e/ca/0d1eca0e-fd98-bd66-dc69-7a81d85e829d/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/96x96ia-75.png" width="24" align="middle" alt="PaperArtifact on X"/></a>
+  <br clear="left"/>
 </p>
 
-<br clear="left"/>
+<br/>
 
 ## Selected Client Projects
 
@@ -73,9 +75,10 @@ Apps I designed and built for clients.
   A pocket parody doll with outfits, travel backdrops, dances, chat and a playful mind-reading moment.
   <br/>
   <a href="https://apps.apple.com/us/app/brigittedoll/id6834583682"><picture><source media="(prefers-color-scheme: dark)" srcset="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/white/en-us"/><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" width="120" alt="Download BrigitteDoll on the App Store"/></picture></a>
+  <br clear="left"/>
 </p>
 
-<br clear="left"/>
+<br/>
 
 <p>
   <a href="https://apps.apple.com/us/app/the-moses-deck/id6808192439"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/28/86/83288671-84b6-1bea-1aa4-86ed1a674d8f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/320x320ia-75.png" width="80" align="left" alt="The Moses Deck icon"/></a>
@@ -84,9 +87,10 @@ Apps I designed and built for clients.
   A luxury watch boutique and vault experience built around a magic effect, inspired by Moses The Jeweler.
   <br/>
   <a href="https://apps.apple.com/us/app/the-moses-deck/id6808192439"><picture><source media="(prefers-color-scheme: dark)" srcset="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/white/en-us"/><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" width="120" alt="Download The Moses Deck on the App Store"/></picture></a>
+  <br clear="left"/>
 </p>
 
-<br clear="left"/>
+<br/>
 
 <p>
   <a href="https://apps.apple.com/us/app/the-abagnale-deck/id6790590759"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/89/39/7f/89397f46-2693-8347-b73f-f3bd802cb80f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/320x320ia-75.png" width="80" align="left" alt="The Abagnale Deck icon"/></a>
@@ -95,9 +99,10 @@ Apps I designed and built for clients.
   The official companion app for the Bicycle Frank Abagnale Deck, with exclusive effects and augmented reality.
   <br/>
   <a href="https://apps.apple.com/us/app/the-abagnale-deck/id6790590759"><picture><source media="(prefers-color-scheme: dark)" srcset="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/white/en-us"/><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" width="120" alt="Download The Abagnale Deck on the App Store"/></picture></a>
+  <br clear="left"/>
 </p>
 
-<br clear="left"/>
+<br/>
 
 ## Technology Stack
 
