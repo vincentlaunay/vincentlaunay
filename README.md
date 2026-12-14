@@ -66,20 +66,38 @@ I'm drawn to the places where design, interaction and technology overlap: augmen
 
 Apps I designed and built for clients.
 
-<table>
-  <tr>
-    <td width="91" align="center"><a href="https://apps.apple.com/us/app/brigittedoll/id6834583682"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ea/be/8d/eabe8dfe-0353-dd7e-11a7-24fc38e7c090/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg" width="64" alt="BrigitteDoll icon"/></a></td>
-    <td><a href="https://apps.apple.com/us/app/brigittedoll/id6834583682"><strong>BrigitteDoll</strong></a><br/>A pocket parody doll with outfits, travel backdrops, dances, chat and a playful mind-reading moment.<br/><br/><a href="https://apps.apple.com/us/app/brigittedoll/id6834583682"><picture><source media="(prefers-color-scheme: dark)" srcset="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/white/en-us"/><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" width="120" alt="Download BrigitteDoll on the App Store"/></picture></a></td>
-  </tr>
-  <tr>
-    <td width="91" align="center"><a href="https://apps.apple.com/us/app/the-moses-deck/id6808192439"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/28/86/83288671-84b6-1bea-1aa4-86ed1a674d8f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg" width="64" alt="The Moses Deck icon"/></a></td>
-    <td><a href="https://apps.apple.com/us/app/the-moses-deck/id6808192439"><strong>The Moses Deck</strong></a><br/>A luxury watch boutique and vault experience built around a magic effect, inspired by Moses The Jeweler.<br/><br/><a href="https://apps.apple.com/us/app/the-moses-deck/id6808192439"><picture><source media="(prefers-color-scheme: dark)" srcset="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/white/en-us"/><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" width="120" alt="Download The Moses Deck on the App Store"/></picture></a></td>
-  </tr>
-  <tr>
-    <td width="91" align="center"><a href="https://apps.apple.com/us/app/the-abagnale-deck/id6790590759"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/89/39/7f/89397f46-2693-8347-b73f-f3bd802cb80f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg" width="64" alt="The Abagnale Deck icon"/></a></td>
-    <td><a href="https://apps.apple.com/us/app/the-abagnale-deck/id6790590759"><strong>The Abagnale Deck</strong></a><br/>The official companion app for the Bicycle Frank Abagnale Deck, with exclusive effects and augmented reality.<br/><br/><a href="https://apps.apple.com/us/app/the-abagnale-deck/id6790590759"><picture><source media="(prefers-color-scheme: dark)" srcset="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/white/en-us"/><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" width="120" alt="Download The Abagnale Deck on the App Store"/></picture></a></td>
-  </tr>
-</table>
+<p>
+  <a href="https://apps.apple.com/us/app/brigittedoll/id6834583682"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ea/be/8d/eabe8dfe-0353-dd7e-11a7-24fc38e7c090/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/320x320ia-75.png" width="80" align="left" alt="BrigitteDoll icon"/></a>
+  <a href="https://apps.apple.com/us/app/brigittedoll/id6834583682"><strong>BrigitteDoll</strong></a>
+  <br/>
+  A pocket parody doll with outfits, travel backdrops, dances, chat and a playful mind-reading moment.
+  <br/>
+  <a href="https://apps.apple.com/us/app/brigittedoll/id6834583682"><picture><source media="(prefers-color-scheme: dark)" srcset="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/white/en-us"/><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" width="120" alt="Download BrigitteDoll on the App Store"/></picture></a>
+</p>
+
+<br clear="left"/>
+
+<p>
+  <a href="https://apps.apple.com/us/app/the-moses-deck/id6808192439"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/28/86/83288671-84b6-1bea-1aa4-86ed1a674d8f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/320x320ia-75.png" width="80" align="left" alt="The Moses Deck icon"/></a>
+  <a href="https://apps.apple.com/us/app/the-moses-deck/id6808192439"><strong>The Moses Deck</strong></a>
+  <br/>
+  A luxury watch boutique and vault experience built around a magic effect, inspired by Moses The Jeweler.
+  <br/>
+  <a href="https://apps.apple.com/us/app/the-moses-deck/id6808192439"><picture><source media="(prefers-color-scheme: dark)" srcset="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/white/en-us"/><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" width="120" alt="Download The Moses Deck on the App Store"/></picture></a>
+</p>
+
+<br clear="left"/>
+
+<p>
+  <a href="https://apps.apple.com/us/app/the-abagnale-deck/id6790590759"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/89/39/7f/89397f46-2693-8347-b73f-f3bd802cb80f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/320x320ia-75.png" width="80" align="left" alt="The Abagnale Deck icon"/></a>
+  <a href="https://apps.apple.com/us/app/the-abagnale-deck/id6790590759"><strong>The Abagnale Deck</strong></a>
+  <br/>
+  The official companion app for the Bicycle Frank Abagnale Deck, with exclusive effects and augmented reality.
+  <br/>
+  <a href="https://apps.apple.com/us/app/the-abagnale-deck/id6790590759"><picture><source media="(prefers-color-scheme: dark)" srcset="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/white/en-us"/><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" width="120" alt="Download The Abagnale Deck on the App Store"/></picture></a>
+</p>
+
+<br clear="left"/>
 
 ## Technology Stack
 
