@@ -7,8 +7,6 @@
 </p>
 
 <p align="center">
-  <a href="https://vincentlaunay.dev"><img src="https://img.icons8.com/fluency/96/safari.png" width="40" alt="Website"/></a>
-  &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/vincent-launay-dev/"><img src="https://img.icons8.com/fluency/96/linkedin.png" width="40" alt="LinkedIn"/></a>
   &nbsp;&nbsp;
   <a href="https://apps.apple.com/us/developer/vincent-launay/id1198218316"><img src="https://img.icons8.com/fluency/96/apple-app-store.png" width="40" alt="App Store"/></a>
@@ -16,10 +14,6 @@
   <a href="https://www.tiktok.com/@vincentlaunay.dev"><img src="https://img.icons8.com/fluency/96/tiktok.png" width="40" alt="TikTok"/></a>
   &nbsp;&nbsp;
   <a href="https://www.facebook.com/profile.php?id=1308100665"><img src="https://img.icons8.com/fluency/96/facebook.png" width="40" alt="Facebook"/></a>
-</p>
-
-<p align="center">
-  <a href="https://vincentlaunay.dev">vincentlaunay.dev</a>
 </p>
 
 ## About Me
