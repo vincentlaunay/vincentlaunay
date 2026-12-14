@@ -7,17 +7,17 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/vincent-launay-dev/"><img src="https://img.icons8.com/fluency/96/linkedin.png" width="40" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/vincent-launay-dev/"><img src="https://img.icons8.com/pulsar-gradient/96/linkedin.png" width="40" alt="LinkedIn"/></a>
   &nbsp;&nbsp;
-  <a href="https://apps.apple.com/us/developer/vincent-launay/id1198218316"><img src="https://img.icons8.com/fluency/96/apple-app-store.png" width="40" alt="App Store"/></a>
+  <a href="https://apps.apple.com/us/developer/vincent-launay/id1198218316"><img src="https://img.icons8.com/pulsar-gradient/96/apple-app-store.png" width="40" alt="App Store"/></a>
   &nbsp;&nbsp;
-  <a href="https://www.instagram.com/vincentlaunay.dev"><img src="https://img.icons8.com/fluency/96/instagram-new.png" width="40" alt="Instagram"/></a>
+  <a href="https://www.instagram.com/vincentlaunay.dev"><img src="https://img.icons8.com/pulsar-gradient/96/instagram-new.png" width="40" alt="Instagram"/></a>
   &nbsp;&nbsp;
-  <a href="https://www.threads.com/@vincentlaunay.dev"><img src="https://iconsdb.app/api/v1/icon/app-icons/threads.png" width="30" alt="Threads"/></a>
+  <a href="https://www.threads.com/@vincentlaunay.dev"><img src="https://img.icons8.com/pulsar-gradient/96/threads.png" width="40" alt="Threads"/></a>
   &nbsp;&nbsp;
-  <a href="https://www.tiktok.com/@vincentlaunay.dev"><img src="https://img.icons8.com/fluency/96/tiktok.png" width="40" alt="TikTok"/></a>
+  <a href="https://www.tiktok.com/@vincentlaunay.dev"><img src="https://img.icons8.com/pulsar-gradient/96/tiktok.png" width="40" alt="TikTok"/></a>
   &nbsp;&nbsp;
-  <a href="https://www.facebook.com/profile.php?id=1308100665"><img src="https://img.icons8.com/fluency/96/facebook.png" width="40" alt="Facebook"/></a>
+  <a href="https://www.facebook.com/profile.php?id=1308100665"><img src="https://img.icons8.com/pulsar-gradient/96/facebook-new.png" width="40" alt="Facebook"/></a>
 </p>
 
 ## About Me
