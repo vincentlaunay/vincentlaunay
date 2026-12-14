@@ -13,7 +13,7 @@
   &nbsp;&nbsp;
   <a href="https://www.instagram.com/vincentlaunay.dev"><img src="https://img.icons8.com/fluency/96/instagram-new.png" width="40" alt="Instagram"/></a>
   &nbsp;&nbsp;
-<a href="https://www.threads.com/@vincentlaunay.dev"><img src="https://iconsdb.app/api/v1/icon/app-icons/threads.png" width="40" alt="Threads"/></a>
+  <a href="https://www.threads.com/@vincentlaunay.dev"><img src="https://iconsdb.app/api/v1/icon/app-icons/threads.png" width="30" alt="Threads"/></a>
   &nbsp;&nbsp;
   <a href="https://www.tiktok.com/@vincentlaunay.dev"><img src="https://img.icons8.com/fluency/96/tiktok.png" width="40" alt="TikTok"/></a>
   &nbsp;&nbsp;
