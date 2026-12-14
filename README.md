@@ -36,7 +36,13 @@ I'm drawn to the places where design, interaction and technology overlap: augmen
   <br/>
   My independent studio, where I design, build and publish apps, with a focus on digital magic and mentalism.
   <br/>
-  <a href="https://xtremagic.com">xtremagic.com</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/xtremagic">github.com/xtremagic</a>
+  <a href="https://xtremagic.com"><img src="https://img.icons8.com/pulsar-gradient/96/globe.png" width="26" alt="Xtremagic website"/></a>
+  &nbsp;
+  <a href="https://github.com/xtremagic"><img src="https://img.icons8.com/pulsar-gradient/96/github.png" width="26" alt="Xtremagic on GitHub"/></a>
+  &nbsp;
+  <a href="https://www.instagram.com/xtremagic/"><img src="https://img.icons8.com/pulsar-gradient/96/instagram-new.png" width="26" alt="Xtremagic on Instagram"/></a>
+  &nbsp;
+  <a href="https://x.com/xtremagic"><img src="https://img.icons8.com/pulsar-gradient/96/twitterx.png" width="26" alt="Xtremagic on X"/></a>
 </p>
 
 <br clear="left"/>
@@ -47,7 +53,11 @@ I'm drawn to the places where design, interaction and technology overlap: augmen
   <br/>
   My personal creative lab: software experiments, prototypes, interactive concepts and new ideas, explored before they become anything else.
   <br/>
-  <a href="https://www.tiktok.com/@paperartifact">@paperartifact on TikTok</a>
+  <a href="https://www.instagram.com/paperartifact/"><img src="https://img.icons8.com/pulsar-gradient/96/instagram-new.png" width="26" alt="PaperArtifact on Instagram"/></a>
+  &nbsp;
+  <a href="https://www.tiktok.com/@paperartifact"><img src="https://img.icons8.com/pulsar-gradient/96/tiktok.png" width="26" alt="PaperArtifact on TikTok"/></a>
+  &nbsp;
+  <a href="https://x.com/PaperArtifactX"><img src="https://img.icons8.com/pulsar-gradient/96/twitterx.png" width="26" alt="PaperArtifact on X"/></a>
 </p>
 
 <br clear="left"/>
